@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>History of Operating Systems — Presentation</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+  :root{--accent:#0b6b6b;--muted:#546b6b;--card:#fff;--bg:#f4fbfb;--maxw:1100px}
+  *{box-sizing:border-box}
+  body{font-family:Inter,Arial,Helvetica,sans-serif;margin:0;background:var(--bg);color:#072a2a}
+  .wrap{max-width:var(--maxw);margin:28px auto;padding:20px}
+  header{display:flex;align-items:center;gap:16px;margin-bottom:14px}
+  header h1{margin:0;color:var(--accent);font-size:20px}
+  header p{margin:0;color:var(--muted)}
+  nav{margin-left:auto}
+  nav a{margin-left:8px;text-decoration:none;padding:8px 10px;background:var(--card);border-radius:8px;border:1px solid rgba(0,0,0,0.05);color:var(--accent);font-weight:600}
+  main{display:grid;grid-template-columns:260px 1fr;gap:18px}
+  aside{position:sticky;top:18px;background:linear-gradient(180deg,#fff,#fbfffe);padding:12px;border-radius:10px;border:1px solid rgba(0,0,0,0.04);height:calc(100vh - 36px);overflow:auto}
+  aside h3{margin:0 0 8px 0;color:var(--muted)}
+  aside a{display:block;padding:8px 6px;text-decoration:none;color:#083535;border-radius:8px;margin:6px 0}
+  .content{background:var(--card);padding:16px;border-radius:12px;border:1px solid rgba(0,0,0,0.04)}
+  section{padding:12px 6px;border-bottom:1px dashed rgba(0,0,0,0.04)}
+  h2{margin:4px 0 10px;color:var(--accent)}
+  p{margin:6px 0;color:#0b3a3a}
+  ul{margin:6px 0 10px 18px}
+  .hero{width:100%;height:180px;border-radius:10px;background-size:cover;background-position:center;margin:8px 0}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .card{padding:12px;border-radius:8px;background:#fbfffe;border:1px solid rgba(0,0,0,0.03)}
+  .small{font-size:13px;color:var(--muted)}
+  footer{margin-top:12px;padding-top:8px;border-top:1px solid rgba(0,0,0,0.04);color:var(--muted);font-size:13px;display:flex;justify-content:space-between}
+  @media(max-width:900px){main{grid-template-columns:1fr}aside{position:relative;height:auto}}
+  iframe{border-radius:8px;border:1px solid rgba(0,0,0,0.06)}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>History of Operating Systems</h1>
+        <p class="small">Multimedia presentation — 15 sections</p>
+      </div>
+      <nav>
+        <a href="#title">Home</a>
+        <a href="#summary">Summary</a>
+      </nav>
+    </header>
+
+    <main>
+      <aside aria-label="Contents">
+        <h3>Contents</h3>
+        <a href="#title">1. Title</a>
+        <a href="#intro1">2. What is an OS?</a>
+        <a href="#intro2">3. Early history (1940s–1950s)</a>
+        <a href="#intro3">4. Batch systems (1950s–1960s)</a>
+        <a href="#feat1a">5. Time-sharing (1960s)</a>
+        <a href="#feat1b">6. Multitasking & Multiprogramming</a>
+        <a href="#feat1c">7. Emergence of UNIX</a>
+        <a href="#feat2a">8. Microcomputers & MS-DOS</a>
+        <a href="#feat2b">9. Graphical User Interfaces (GUI)</a>
+        <a href="#feat2c">10. Windows evolution</a>
+        <a href="#feat3a">11. Unix/Linux growth</a>
+        <a href="#feat3b">12. Mobile OS (iOS/Android)</a>
+        <a href="#feat3c">13. Virtualization & Cloud OS</a>
+        <a href="#video">14. Video (history overview)</a>
+        <a href="#summary">15. Summary</a>
+      </aside>
+
+      <article class="content">
+        <!-- 1 Title -->
+        <section id="title">
+          <h2>1. Title</h2>
+          <div class="hero" style="background-image:url('https://images.unsplash.com/photo-1518779578993-ec3579fee39f?auto=format&fit=crop&w=1400&q=60')"></div>
+          <p><strong>History of Operating Systems</strong> — brief timeline: from early batch systems to modern mobile and cloud operating systems.</p>
+        </section>
+
+        <!-- 2-4 Intro -->
+        <section id="intro1">
+          <h2>2. What is an Operating System?</h2>
+          <ul>
+            <li>Software that manages hardware and provides services for programs.</li>
+            <li>Functions: process scheduling, memory management, I/O, file system, security.</li>
+            <li>Acts as an interface between user and machine.</li>
+          </ul>
+        </section>
+
+        <section id="intro2">
+          <h2>3. Early history (1940s–1950s)</h2>
+          <p>Early computers ran single programs loaded manually. No real OS: programmers controlled hardware directly.</p>
+          <ul>
+            <li>Punched cards and manual job control.</li>
+            <li>Lead to need for automating job sequencing.</li>
+          </ul>
+        </section>
+
+        <section id="intro3">
+          <h2>4. Batch systems (1950s–1960s)</h2>
+          <p>Batch processing automated running multiple jobs without human intervention between each job.</p>
+          <ul>
+            <li>Job control languages and spoolers appeared.</li>
+            <li>Increased throughput on mainframes.</li>
+          </ul>
+        </section>
+
+        <!-- 5-7 Feature 1: Time-sharing / UNIX -->
+        <section id="feat1a">
+          <h2>5. Time-sharing (1960s)</h2>
+          <p>Time-sharing allowed multiple users to interact with a computer concurrently via terminals.</p>
+          <ul>
+            <li>Key concept: CPU time slices and scheduling.</li>
+            <li>Enabled interactive computing vs. batch.</li>
+          </ul>
+        </section>
+
+        <section id="feat1b">
+          <h2>6. Multiprogramming & Multitasking</h2>
+          <p>OS evolved to manage several programs in memory simultaneously — improving CPU utilization.</p>
+          <ul>
+            <li>Memory allocation, process switching, I/O overlap.</li>
+            <li>Basis for modern multitasking OS.</li>
+          </ul>
+        </section>
+
+        <section id="feat1c">
+          <h2>7. Emergence of UNIX (late 1960s - 1970s)</h2>
+          <p>UNIX introduced portable, multiuser design and powerful utilities — influenced many modern OSes.</p>
+          <ul>
+            <li>Modularity, C language implementation, hierarchical file system.</li>
+            <li>Spawned many Unix-like systems (BSD, Linux).</li>
+          </ul>
+        </section>
+
+        <!-- 8-11 Feature 2: Personal computers, GUIs, Windows -->
+        <section id="feat2a">
+          <h2>8. Microcomputers & MS-DOS (1970s–1980s)</h2>
+          <p>Personal computers created a market for simpler OSs: MS-DOS as a single-user, command-line OS.</p>
+          <ul>
+            <li>Limited multitasking, direct hardware control.</li>
+            <li>Provided platform for early PC software ecosystem.</li>
+          </ul>
+        </section>
+
+        <section id="feat2b">
+          <h2>9. Graphical User Interfaces (GUI)</h2>
+          <p>GUIs brought windows, icons and mouse interaction to mainstream users (Xerox PARC → Apple Macintosh → Windows).</p>
+          <ul>
+            <li>Made computers accessible to non-technical users.</li>
+            <li>Shifted OS design towards user experience.</li>
+          </ul>
+          <div style="margin-top:8px" class="two">
+            <div class="card"><img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=800&q=60" style="width:100%;border-radius:6px"></div>
+            <div class="card"><p class="small">GUIs required new windowing systems, graphics drivers and event-driven programming.</p></div>
+          </div>
+        </section>
+
+        <section id="feat2c">
+          <h2>10. Windows evolution</h2>
+          <p>Microsoft Windows evolved from GUI shell over DOS to full-fledged OS (Windows NT family) supporting preemptive multitasking and security.</p>
+          <ul>
+            <li>Key milestones: Windows 3.x, 95, XP, Vista/7/10/11.</li>
+            <li>NT kernel separated consumer and enterprise lines.</li>
+          </ul>
+        </section>
+
+        <!-- 11-14 Feature 3: Unix/Linux, Mobile, Cloud -->
+        <section id="feat3a">
+          <h2>11. Unix/Linux growth</h2>
+          <p>Linux (1991) made Unix-like OS free and widely available, powering servers, embedded systems and desktops.</p>
+          <ul>
+            <li>Open-source development, distributions (Ubuntu, Fedora).</li>
+            <li>Dominant in servers and supercomputing.</li>
+          </ul>
+        </section>
+
+        <section id="feat3b">
+          <h2>12. Mobile OS: iOS & Android</h2>
+          <p>Smartphones created mobile-specific OSs optimized for touch, power and app ecosystems.</p>
+          <ul>
+            <li>Android (Linux-based) and iOS (Darwin/Unix-based).</li>
+            <li>App stores, sandboxing, power management.</li>
+          </ul>
+        </section>
+
+        <section id="feat3c">
+          <h2>13. Virtualization & Cloud OS</h2>
+          <p>Virtualization abstracts hardware allowing multiple virtual machines; cloud platforms run OS-like orchestration (containers, orchestration).</p>
+          <ul>
+            <li>Hypervisors (VMware, KVM) and containers (Docker).</li>
+            <li>Orchestration: Kubernetes — manages many containerized workloads.</li>
+          </ul>
+        </section>
+
+        <!-- 14 Video -->
+        <section id="video">
+          <h2>14. Video — History overview</h2>
+          <p>Embedded video overview of OS history (replace the src with a YouTube embed URL you choose).</p>
+          <!-- REPLACE the VIDEO_SRC below with your YouTube embed URL:
+               Example embed URL format: https://www.youtube.com/embed/VIDEO_ID
+               Replace the src value below with that URL -->
+          <div style="max-width:900px;margin:10px 0;">
+            <iframe width="100%" height="480" src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="History of Operating Systems (replace this URL)" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          </div>
+          <p class="small">If you want a specific lecture, open the YouTube video → Share → Embed → copy the embed URL and paste it into the iframe src above.</p>
+        </section>
+
+        <!-- 15 Summary -->
+        <section id="summary">
+          <h2>15. Summary</h2>
+          <ul>
+            <li>OS history moved from manual job control → batch → time-sharing → personal GUIs → mobile & cloud.</li>
+            <li>Key themes: multitasking, portability (UNIX), usability (GUI), openness (Linux), scalability (cloud).</li>
+            <li>Modern OS combines security, virtualization, energy efficiency and rich ecosystems.</li>
+          </ul>
+          <p class="small">Use this page as base for your Google Slides: each section = 1 slide. Add images, speaker notes and the YouTube video slide as required by your assignment.</p>
+        </section>
+
+        <footer>
+          <div>Created for OS History presentation</div>
+          <div class="small">Save as <code>index.html</code> — host or embed in Google Sites</div>
+        </footer>
+      </article>
+    </main>
+  </div>
+
+  <script>
+    // Smooth scroll for side links
+    document.querySelectorAll('aside a, nav a').forEach(a=>{
+      a.addEventListener('click', e=>{
+        e.preventDefault();
+        const t = document.querySelector(a.getAttribute('href'));
+        if(t) t.scrollIntoView({behavior:'smooth', block:'start'});
+      });
+    });
+  </script>
+</body>
+</html>
